@@ -1,0 +1,18 @@
+# Public repo: confidential and personal material must never be added
+*call-notes*
+*discovery*
+case-study*
+note-to-client*
+submission-form*
+*.pdf
+*.zip
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+.claude/
+.DS_Store
+__pycache__/
+*.pyc
